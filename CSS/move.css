@@ -1,0 +1,39 @@
+body{
+            font-family: Arial, sans-serif;
+             background: linear-gradient(to right, #2c3e50, #6c500b);
+            margin: 0; padding: 0;
+            display: flex; justify-content: center; align-items: center;
+            height: 100vh;
+            color: #fff;
+        }
+       img{
+        width: 300px;
+        height: 250px;
+       }
+       nav{
+        width: 300px;
+        height: fit-content;
+        overflow: hidden;
+        margin: auto;
+       }
+       ul{
+        padding: 0px;
+        position: relative;
+        list-style: none;
+        width: 1500px;
+        animation: sliding 15s ease-in-out infinite;
+       }
+       li{
+        float: left;
+        position: relative;
+       }
+       @keyframes sliding{
+        0%{left:0px}
+        30%{left:-300px}
+        50%{left:-600px}
+        75%{left:-900px}
+        100%{left:-1200px}
+       }
+       ul:hover{
+        animation-play-state: paused;
+       }
